@@ -1,0 +1,3 @@
+"CFBundleName" = "拾帧";
+"CFBundleDisplayName" = "拾帧";
+"NSDownloadsFolderUsageDescription" = "将视频保存至所选目录，并在该目录内保留断点续传分段。";

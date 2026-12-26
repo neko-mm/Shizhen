@@ -1,0 +1,15 @@
+拾帧 · 0.1.1
+Apple Silicon · 构建目标 macOS 15 及以上
+
+将 拾帧.app 拖到“应用程序”或其他可写目录，再打开副本。
+直接按 ⌘V 粘贴链接，点“开始下载”。默认保存至“下载”内的 Shizhen Preview 文件夹。
+默认关闭自动读取剪贴板，默认开启备用解析线路与自动重命名，可在菜单栏“隐私与下载”自由调整。
+仅本地临时签名，尚未通过 Apple 公证。请勿关闭系统安全保护。
+
+Shizhen · 0.1.1
+Apple Silicon · deployment target macOS 15+
+
+Copy 拾帧.app to Applications or a writable folder, then open the copy.
+Paste links with Command-V and select 开始下载. Files go to Downloads/Shizhen Preview.
+Clipboard monitoring starts off; fallback resolvers and auto-renaming start on under 隐私与下载.
+This build is ad-hoc signed and has not been notarized. Keep system protections enabled.
